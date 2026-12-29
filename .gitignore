@@ -1,0 +1,40 @@
+# Roblox place files and exports (never committed)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+# Binary and generated assets
+*.blend
+*.blend1
+*.glb
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.rar
+*.7z
+# Build output and local tools
+build/
+.tools/
+.luau-lsp/
+node_modules/
+Packages/
+DevPackages/
+ServerPackages/
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.ROBLOSECURITY
+*.cookie
+credentials*
+*.local.json
+.claude/
+# OS and editor
+Thumbs.db
+.DS_Store
+.vscode/
+__pycache__/
